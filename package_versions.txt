@@ -28,8 +28,8 @@ body-parser              2.2.2             npm
 brace-expansion          5.0.4             npm                   
 brotli-libs              1.1.1-r0          apk                   
 buffer-from              1.1.2             npm                   
-busybox                  1.37.0-r20        apk                   
-busybox-binsh            1.37.0-r20        apk                   
+busybox                  1.37.0-r21        apk                   
+busybox-binsh            1.37.0-r21        apk                   
 bytes                    3.1.2             npm                   
 c-ares                   1.34.9-r0         apk                   
 ca-certificates          20261020-r0       apk                   
@@ -120,7 +120,7 @@ lazy-cache               2.0.2             npm
 libapk2                  2.14.13-r0        apk                   
 libattr                  2.5.2-r2          apk                   
 libbsd                   0.12.2-r0         apk                   
-libcrypto3               3.5.9-r0          apk                   
+libcrypto3               3.5.10-r0         apk                   
 libcurl                  8.14.1-r4         apk                   
 libgcc                   14.2.0-r6         apk                   
 libidn2                  2.3.7-r0          apk                   
@@ -129,7 +129,7 @@ libmd                    1.1.0-r0          apk
 libncursesw              6.5_p20250503-r0  apk                   
 libproc2                 4.0.4-r3          apk                   
 libpsl                   0.21.5-r3         apk                   
-libssl3                  3.5.9-r0          apk                   
+libssl3                  3.5.10-r0         apk                   
 libstdc++                14.2.0-r6         apk                   
 libunistring             1.3-r0            apk                   
 linux-pam                1.7.0-r4          apk                   
@@ -227,7 +227,7 @@ snowball                 0.3.1             npm
 source-map-js            1.2.1             npm                   
 sprintf-js               1.0.3             npm                   
 sqlite-libs              3.49.2-r1         apk                   
-ssl_client               1.37.0-r20        apk                   
+ssl_client               1.37.0-r21        apk                   
 statuses                 2.0.2             npm                   
 string_decoder           1.3.0             npm                   
 strip-bom-string         1.0.0             npm                   
@@ -258,4 +258,4 @@ wrappy                   1.0.2             npm
 write-file-atomic        3.0.3             npm                   
 yallist                  3.1.1             npm                   
 zlib                     1.4-r0            apk                   
-zstd-libs                1.5.7-r0          apk                   
+zstd-libs                1.6.0-r1          apk                   
