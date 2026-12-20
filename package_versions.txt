@@ -28,8 +28,8 @@ body-parser              2.2.2             npm
 brace-expansion          5.0.4             npm                   
 brotli-libs              1.1.1-r0          apk                   
 buffer-from              1.1.2             npm                   
-busybox                  1.37.0-r21        apk                   
-busybox-binsh            1.37.0-r21        apk                   
+busybox                  1.37.0-r24        apk                   
+busybox-binsh            1.37.0-r24        apk                   
 bytes                    3.1.2             npm                   
 c-ares                   1.34.9-r0         apk                   
 ca-certificates          20261020-r0       apk                   
@@ -226,8 +226,8 @@ skalibs-libs             2.14.4.0-r0       apk
 snowball                 0.3.1             npm                   
 source-map-js            1.2.1             npm                   
 sprintf-js               1.0.3             npm                   
-sqlite-libs              3.49.2-r1         apk                   
-ssl_client               1.37.0-r21        apk                   
+sqlite-libs              3.49.2-r2         apk                   
+ssl_client               1.37.0-r24        apk                   
 statuses                 2.0.2             npm                   
 string_decoder           1.3.0             npm                   
 strip-bom-string         1.0.0             npm                   
